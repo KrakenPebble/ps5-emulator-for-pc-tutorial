@@ -22,7 +22,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/sgJ48vrsMezJMKct4">
+  <a href="https://share.google/2EiGc9IVMqHBHgRJx">
     <img src="https://img.shields.io/badge/DOWNLOAD-E91E63?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E91E63" alt="Download" />
   </a>
 </div>
@@ -278,7 +278,7 @@
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/sgJ48vrsMezJMKct4">
+  <a href="https://share.google/2EiGc9IVMqHBHgRJx">
     <img src="https://img.shields.io/badge/DOWNLOAD-E91E63?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E91E63" alt="Download" />
   </a>
 </div>
@@ -385,7 +385,7 @@ This guide is for Windows only.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/sgJ48vrsMezJMKct4">
+  <a href="https://share.google/2EiGc9IVMqHBHgRJx">
     <img src="https://img.shields.io/badge/DOWNLOAD-E91E63?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E91E63" alt="Download" />
   </a>
 </div>
